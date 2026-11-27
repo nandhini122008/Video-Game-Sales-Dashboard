@@ -1,0 +1,12 @@
+.stApp {
+    background-color: #0B1220;
+}
+h1, h2, h3 {
+    color: #E5E7EB;
+}
+[data-testid="stMetric"] {
+    background: #142238;
+    border: 1px solid #26364F;
+    padding: 14px;
+    border-radius: 12px;
+}
